@@ -55,13 +55,6 @@ proxies:
   skip-cert-verify: true
   sni: whatsapp.com
   type: hysteria2
-- name: hysteria2-1827145810
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: t.me
-  type: hysteria2
 - name: hysteria2-1827145886
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -342,13 +335,6 @@ proxies:
   skip-cert-verify: true
   sni: 'off'
   type: hysteria2
-- name: hysteria2-1828529039
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152-69-231-175.liao.kdns.fr
-  skip-cert-verify: true
-  sni: 152-69-231-175.liao.kdns.fr
-  type: hysteria2
 - name: hysteria2-1828529280
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
@@ -398,13 +384,6 @@ proxies:
   skip-cert-verify: true
   sni: bing.com
   type: hysteria2
-- name: hysteria2-1832765000
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
 - name: hysteria2-1832765334
   password: e795f042-4c9f-46d1-9d85-8816e0ff0cfb
   port: 8443
@@ -432,13 +411,6 @@ proxies:
   server: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
   sni: t.me
-  type: hysteria2
-- name: hysteria2-1832765454
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-fr-001.fastervpn.world
-  skip-cert-verify: true
-  sni: vpn-fr-001.fastervpn.world
   type: hysteria2
 - name: hysteria2-1832765996
   password: M2NbFywBXjS9Ova8SgqRrQkp
@@ -965,6 +937,13 @@ proxies:
   skip-cert-verify: true
   sni: ''
   type: hysteria2
+- name: hysteria2-1874689802
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  port: 443
+  server: vpn-sg-001.fastervpn.world
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria2
 - name: hysteria2-1874927573
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -1027,13 +1006,6 @@ proxies:
   server: 202.146.222.29
   skip-cert-verify: true
   sni: https%3a%2f%2ft.me%2fwangcai2%e2%81%bf%c3%9f%c2%ab%e2%81%bf%c3%9f
-  type: hysteria2
-- name: hysteria2-1889533566
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152-69-231-175.liao.kdns.fr
-  skip-cert-verify: true
-  sni: 127.0.0.1
   type: hysteria2
 - name: hysteria2-1901880718
   password: d4ca9415f0eac7897472e1e5b86d2e96
@@ -1105,13 +1077,6 @@ proxies:
   skip-cert-verify: true
   sni: …
   type: hysteria2
-- name: hysteria2-1935808000
-  password: c3a8753e-317e-479e-bee7-01adf5e2af7e
-  port: 8443
-  server: fre.guren1.me
-  skip-cert-verify: true
-  sni: fre.guren1.me
-  type: hysteria2
 - name: hysteria2-1938640639
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -1125,13 +1090,6 @@ proxies:
   server: 202.146.222.29
   skip-cert-verify: true
   sni: https%3a%2f%2ft.me%2fwangcai2%e2%89%a1%c6%92%c3%a7
-  type: hysteria2
-- name: hysteria2-1948826032
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152.69.231.175
-  skip-cert-verify: true
-  sni: 152.69.231.175
   type: hysteria2
 - name: hysteria2-1955216961
   password: d4ca9415f0eac7897472e1e5b86d2e96
@@ -1805,13 +1763,6 @@ proxies:
   skip-cert-verify: true
   sni: https%253a%252f%252ft.me%252foneclickvpnkeys
   type: hysteria2
-- name: hysteria2-2076273622
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2
-  type: hysteria2
 - name: hysteria2-2076273625
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -2365,13 +2316,6 @@ proxies:
   skip-cert-verify: true
   sni: mother-earth.fyi
   type: hysteria2
-- name: hysteria2-2138967266
-  password: 15ba7c28-7321-4aea-83c4-9bc5852d4ee3
-  port: 21544
-  server: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
 - name: hysteria2-2140017543
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
@@ -2679,13 +2623,6 @@ proxies:
   server: 129.146.93.145
   skip-cert-verify: true
   sni: www.bing.com
-  type: hysteria2
-- name: hysteria2-2169040489
-  password: a3f660a6-e34a-4130-85dd-f0c4e938dae5
-  port: 443
-  server: 185.236.22.181
-  skip-cert-verify: false
-  sni: media.embrofree.org
   type: hysteria2
 - name: hysteria2-2169103693
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
@@ -3086,13 +3023,6 @@ proxies:
   skip-cert-verify: false
   sni: dc1.evilnet.lat
   type: hysteria2
-- name: hysteria2-2172291488
-  password: fce629d692a7b1ad71a17dae29d8b3c6
-  port: 8443
-  server: 172.87.24.53
-  skip-cert-verify: true
-  sni: off,us,us
-  type: hysteria2
 - name: hysteria2-2172291489
   password: oracle_hy2_pass_2026
   port: 8443
@@ -3106,118 +3036,6 @@ proxies:
   server: 172.87.24.53
   skip-cert-verify: true
   sni: hy2k2p.local,us,us
-  type: hysteria2
-- name: hysteria2-2172485580
-  password: 5874ceeb-5b7c-417a-a233-9873b98866b4
-  port: 54183
-  server: streamquay.top
-  skip-cert-verify: false
-  sni: streamquay.top
-  type: hysteria2
-- name: hysteria2-2172874068
-  password: 65426042-7a1d-4c90-96bc-08d252a962f1
-  port: 21544
-  server: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874071
-  password: 162b2ffc-ed3f-4b68-acb5-3a924fffddd9
-  port: 21537
-  server: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874075
-  password: 162b2ffc-ed3f-4b68-acb5-3a924fffddd9
-  port: 21542
-  server: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874085
-  password: 65426042-7a1d-4c90-96bc-08d252a962f1
-  port: 21539
-  server: snasdhj.fanajkshy39.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy39.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874096
-  password: 65426042-7a1d-4c90-96bc-08d252a962f1
-  port: 21537
-  server: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874107
-  password: 65426042-7a1d-4c90-96bc-08d252a962f1
-  port: 21540
-  server: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874112
-  password: 162b2ffc-ed3f-4b68-acb5-3a924fffddd9
-  port: 21543
-  server: snasdhj.fanajkshy43.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy43.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874115
-  password: c80037f9-1ddd-43e7-85a1-4536c125e69c
-  port: 21542
-  server: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874117
-  password: 65426042-7a1d-4c90-96bc-08d252a962f1
-  port: 21543
-  server: snasdhj.fanajkshy43.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy43.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874120
-  password: 162b2ffc-ed3f-4b68-acb5-3a924fffddd9
-  port: 21538
-  server: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874123
-  password: 65426042-7a1d-4c90-96bc-08d252a962f1
-  port: 21538
-  server: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874124
-  password: 162b2ffc-ed3f-4b68-acb5-3a924fffddd9
-  port: 21544
-  server: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874141
-  password: 65426042-7a1d-4c90-96bc-08d252a962f1
-  port: 21542
-  server: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874147
-  password: 162b2ffc-ed3f-4b68-acb5-3a924fffddd9
-  port: 21540
-  server: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com
-  type: hysteria2
-- name: hysteria2-2172874157
-  password: 162b2ffc-ed3f-4b68-acb5-3a924fffddd9
-  port: 21539
-  server: snasdhj.fanajkshy39.fandjlsadhlkadhlkqwdsadasjhas.com
-  skip-cert-verify: true
-  sni: snasdhj.fanajkshy39.fandjlsadhlkadhlkqwdsadasjhas.com
   type: hysteria2
 - name: hysteria2-2172919900
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
@@ -3240,13 +3058,6 @@ proxies:
   skip-cert-verify: true
   sni: vk.com%22
   type: hysteria2
-- name: hysteria2-2173414237
-  password: 559d806f-8143-441f-b785-ae61898ce88b
-  port: 443
-  server: 83.141.82.24
-  skip-cert-verify: false
-  sni: at-140-kq23.exibit-star.site
-  type: hysteria2
 - name: hysteria2-2173518372
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
@@ -3261,6 +3072,48 @@ proxies:
   skip-cert-verify: true
   sni: off,jp,jp,jp
   type: hysteria2
+- name: hysteria2-2173624366
+  password: 4f689be8-f91a-4a8f-8416-19c135774def
+  port: 54183
+  server: 189.74.114.208
+  skip-cert-verify: false
+  sni: route-to-yandex.top
+  type: hysteria2
+- name: hysteria2-2173624385
+  password: df9a831b-0e76-473e-bd28-1f1c50a8e6cb
+  port: 54183
+  server: 189.74.114.208
+  skip-cert-verify: false
+  sni: route-to-yandex.top
+  type: hysteria2
+- name: hysteria2-2173712356
+  password: df9a831b-0e76-473e-bd28-1f1c50a8e6cb
+  port: 54183
+  server: route-to-yandex.top
+  skip-cert-verify: false
+  sni: route-to-yandex.top
+  type: hysteria2
+- name: hysteria2-2173815775
+  password: YAzkouyV0NDkUEt0sZL0qQ
+  port: 8443
+  server: 107.149.185.105
+  skip-cert-verify: true
+  sni: 107.149.185.105
+  type: hysteria2
+- name: hysteria2-2174233255
+  password: c415498e-cce7-4e6a-aab2-4240b071a044
+  port: 54183
+  server: 189.74.114.208
+  skip-cert-verify: false
+  sni: route-to-yandex.top
+  type: hysteria2
+- name: hysteria2-2174272597
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.38
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
 proxy-groups:
 - interval: 300
   name: auto
@@ -3273,7 +3126,6 @@ proxy-groups:
   - hysteria2-1827145501
   - hysteria2-1827145601
   - hysteria2-1827145791
-  - hysteria2-1827145810
   - hysteria2-1827145886
   - hysteria2-1827534209
   - hysteria2-1827534250
@@ -3314,7 +3166,6 @@ proxy-groups:
   - hysteria2-1828374855
   - hysteria2-1828512872
   - hysteria2-1828529012
-  - hysteria2-1828529039
   - hysteria2-1828529280
   - hysteria2-1830466990
   - hysteria2-1830467063
@@ -3322,12 +3173,10 @@ proxy-groups:
   - hysteria2-1832764034
   - hysteria2-1832764823
   - hysteria2-1832764859
-  - hysteria2-1832765000
   - hysteria2-1832765334
   - hysteria2-1832765364
   - hysteria2-1832765391
   - hysteria2-1832765412
-  - hysteria2-1832765454
   - hysteria2-1832765996
   - hysteria2-1832766149
   - hysteria2-1832880226
@@ -3403,6 +3252,7 @@ proxy-groups:
   - hysteria2-1857072036
   - hysteria2-1858692323
   - hysteria2-1871753077
+  - hysteria2-1874689802
   - hysteria2-1874927573
   - hysteria2-1874927576
   - hysteria2-1875918181
@@ -3412,7 +3262,6 @@ proxy-groups:
   - hysteria2-1884315206
   - hysteria2-1885650185
   - hysteria2-1888267339
-  - hysteria2-1889533566
   - hysteria2-1901880718
   - hysteria2-1903638912
   - hysteria2-1908518020
@@ -3423,10 +3272,8 @@ proxy-groups:
   - hysteria2-1929113992
   - hysteria2-1929366684
   - hysteria2-1930264641
-  - hysteria2-1935808000
   - hysteria2-1938640639
   - hysteria2-1945000637
-  - hysteria2-1948826032
   - hysteria2-1955216961
   - hysteria2-1973548480
   - hysteria2-1981302795
@@ -3523,7 +3370,6 @@ proxy-groups:
   - hysteria2-2076273602
   - hysteria2-2076273606
   - hysteria2-2076273608
-  - hysteria2-2076273622
   - hysteria2-2076273625
   - hysteria2-2076515772
   - hysteria2-2076600409
@@ -3603,7 +3449,6 @@ proxy-groups:
   - hysteria2-2134804450
   - hysteria2-2136241896
   - hysteria2-2138759838
-  - hysteria2-2138967266
   - hysteria2-2140017543
   - hysteria2-2140132005
   - hysteria2-2140132017
@@ -3648,7 +3493,6 @@ proxy-groups:
   - hysteria2-2168909917
   - hysteria2-2169040476
   - hysteria2-2169040483
-  - hysteria2-2169040489
   - hysteria2-2169103693
   - hysteria2-2169103694
   - hysteria2-2169103697
@@ -3706,31 +3550,19 @@ proxy-groups:
   - hysteria2-2171505927
   - hysteria2-2171505928
   - hysteria2-2171506853
-  - hysteria2-2172291488
   - hysteria2-2172291489
   - hysteria2-2172291490
-  - hysteria2-2172485580
-  - hysteria2-2172874068
-  - hysteria2-2172874071
-  - hysteria2-2172874075
-  - hysteria2-2172874085
-  - hysteria2-2172874096
-  - hysteria2-2172874107
-  - hysteria2-2172874112
-  - hysteria2-2172874115
-  - hysteria2-2172874117
-  - hysteria2-2172874120
-  - hysteria2-2172874123
-  - hysteria2-2172874124
-  - hysteria2-2172874141
-  - hysteria2-2172874147
-  - hysteria2-2172874157
   - hysteria2-2172919900
   - hysteria2-2172919901
   - hysteria2-2173262774
-  - hysteria2-2173414237
   - hysteria2-2173518372
   - hysteria2-2173538019
+  - hysteria2-2173624366
+  - hysteria2-2173624385
+  - hysteria2-2173712356
+  - hysteria2-2173815775
+  - hysteria2-2174233255
+  - hysteria2-2174272597
   type: url-test
   url: https://www.gstatic.com/generate_204
 - name: select
@@ -3744,7 +3576,6 @@ proxy-groups:
   - hysteria2-1827145501
   - hysteria2-1827145601
   - hysteria2-1827145791
-  - hysteria2-1827145810
   - hysteria2-1827145886
   - hysteria2-1827534209
   - hysteria2-1827534250
@@ -3785,7 +3616,6 @@ proxy-groups:
   - hysteria2-1828374855
   - hysteria2-1828512872
   - hysteria2-1828529012
-  - hysteria2-1828529039
   - hysteria2-1828529280
   - hysteria2-1830466990
   - hysteria2-1830467063
@@ -3793,12 +3623,10 @@ proxy-groups:
   - hysteria2-1832764034
   - hysteria2-1832764823
   - hysteria2-1832764859
-  - hysteria2-1832765000
   - hysteria2-1832765334
   - hysteria2-1832765364
   - hysteria2-1832765391
   - hysteria2-1832765412
-  - hysteria2-1832765454
   - hysteria2-1832765996
   - hysteria2-1832766149
   - hysteria2-1832880226
@@ -3874,6 +3702,7 @@ proxy-groups:
   - hysteria2-1857072036
   - hysteria2-1858692323
   - hysteria2-1871753077
+  - hysteria2-1874689802
   - hysteria2-1874927573
   - hysteria2-1874927576
   - hysteria2-1875918181
@@ -3883,7 +3712,6 @@ proxy-groups:
   - hysteria2-1884315206
   - hysteria2-1885650185
   - hysteria2-1888267339
-  - hysteria2-1889533566
   - hysteria2-1901880718
   - hysteria2-1903638912
   - hysteria2-1908518020
@@ -3894,10 +3722,8 @@ proxy-groups:
   - hysteria2-1929113992
   - hysteria2-1929366684
   - hysteria2-1930264641
-  - hysteria2-1935808000
   - hysteria2-1938640639
   - hysteria2-1945000637
-  - hysteria2-1948826032
   - hysteria2-1955216961
   - hysteria2-1973548480
   - hysteria2-1981302795
@@ -3994,7 +3820,6 @@ proxy-groups:
   - hysteria2-2076273602
   - hysteria2-2076273606
   - hysteria2-2076273608
-  - hysteria2-2076273622
   - hysteria2-2076273625
   - hysteria2-2076515772
   - hysteria2-2076600409
@@ -4074,7 +3899,6 @@ proxy-groups:
   - hysteria2-2134804450
   - hysteria2-2136241896
   - hysteria2-2138759838
-  - hysteria2-2138967266
   - hysteria2-2140017543
   - hysteria2-2140132005
   - hysteria2-2140132017
@@ -4119,7 +3943,6 @@ proxy-groups:
   - hysteria2-2168909917
   - hysteria2-2169040476
   - hysteria2-2169040483
-  - hysteria2-2169040489
   - hysteria2-2169103693
   - hysteria2-2169103694
   - hysteria2-2169103697
@@ -4177,31 +4000,19 @@ proxy-groups:
   - hysteria2-2171505927
   - hysteria2-2171505928
   - hysteria2-2171506853
-  - hysteria2-2172291488
   - hysteria2-2172291489
   - hysteria2-2172291490
-  - hysteria2-2172485580
-  - hysteria2-2172874068
-  - hysteria2-2172874071
-  - hysteria2-2172874075
-  - hysteria2-2172874085
-  - hysteria2-2172874096
-  - hysteria2-2172874107
-  - hysteria2-2172874112
-  - hysteria2-2172874115
-  - hysteria2-2172874117
-  - hysteria2-2172874120
-  - hysteria2-2172874123
-  - hysteria2-2172874124
-  - hysteria2-2172874141
-  - hysteria2-2172874147
-  - hysteria2-2172874157
   - hysteria2-2172919900
   - hysteria2-2172919901
   - hysteria2-2173262774
-  - hysteria2-2173414237
   - hysteria2-2173518372
   - hysteria2-2173538019
+  - hysteria2-2173624366
+  - hysteria2-2173624385
+  - hysteria2-2173712356
+  - hysteria2-2173815775
+  - hysteria2-2174233255
+  - hysteria2-2174272597
   type: select
 rules:
 - MATCH,select
